@@ -15,3 +15,4 @@ A professional IDE-style runner for the NovaCibes Python API hosted on Hugging F
 - Press `Ctrl+Alt+R` (Windows/Linux) or `Cmd+Alt+R` (Mac).
 - Provide your Hugging Face Access Token.
 # Public-extension-tux-
+# Public-extension-tux-
